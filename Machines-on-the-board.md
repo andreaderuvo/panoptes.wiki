@@ -22,6 +22,20 @@ one box.
   <img src="docs/img/board-phone.png" width="24%" alt="The same board on a phone">
 </p>
 
+## Who is in a session
+
+A session chip carries the agent's name when the session says so — `argus [claude]` — with
+the model in its tooltip. Both come from what the agent declared on its own pane
+(`@argus_agent`, `@argus_model`, written by the status line hook Argus can install for you),
+and neither is ever inferred: a board has no process tree to read and no business running
+`ps` on another machine, so a tile that guessed would be a tile that is occasionally wrong
+about a box you cannot see. A session that says nothing shows nothing.
+
+It costs one `list-panes` per machine per sweep, so forty sessions cost what two do. The
+model is in the tooltip rather than on the chip because a tile with six sessions would
+otherwise carry six model names, and the question a board answers is *which machine needs
+me*.
+
 ## How a machine gets onto the board
 
 Two directions, and the network decides which one you can have.
