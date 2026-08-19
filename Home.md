@@ -3,7 +3,7 @@
 **One page for every machine you run agents on: which are up, what is running on them, and
 which one is waiting for you.**
 
-![Six machines on one board](https://raw.githubusercontent.com/andreaderuvo/panoptes/main/docs/img/board.png)
+![Six machines on one board, and an agent on a seventh stopping to ask](https://raw.githubusercontent.com/andreaderuvo/panoptes/main/docs/img/board.gif)
 
 - [Getting started](Getting-started) — install it, run it, and see it with no machines at all
 - [Machines on the board](Machines-on-the-board) — what a tile says, and the two ways a
